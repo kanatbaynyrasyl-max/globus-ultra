@@ -1,0 +1,67 @@
+body {
+  margin: 0;
+  font-family: Poppins;
+  background: black;
+  overflow: hidden;
+  color: white;
+}
+
+#header {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  padding: 10px;
+  text-align: center;
+  background: rgba(0,0,0,0.6);
+  backdrop-filter: blur(10px);
+  z-index: 10;
+}
+
+#globeViz {
+  width: 100vw;
+  height: 100vh;
+}
+
+.panel {
+  position: absolute;
+  top: 60px;
+  left: 15px;
+  width: 300px;
+  padding: 15px;
+  border-radius: 15px;
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(15px);
+}
+
+input, button {
+  width: 100%;
+  padding: 8px;
+  margin-top: 6px;
+  border-radius: 8px;
+  border: none;
+}
+
+button {
+  background: #00c3ff;
+  color: white;
+  cursor: pointer;
+}
+
+#chat {
+  position: absolute;
+  right: 15px;
+  bottom: 15px;
+  width: 320px;
+  height: 360px;
+  background: rgba(0,0,0,0.6);
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+#messages {
+  flex: 1;
+  padding: 10px;
+  overflow-y: auto;
+  font-size: 12px;
+}
